@@ -1,5 +1,6 @@
 Flask>=3.0,<4
 pandas
 numpy
-scikit-learn
+scikit-learn==1.9.0
 scipy
+gunicorn
